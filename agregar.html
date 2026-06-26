@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Agregar Camiseta</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1> CASACAS STORE</h1>
+
+<nav>
+
+<a href="index.php">Inicio</a>
+<a href="listar.php">Catálogo</a>
+
+</nav>
+
+</header>
+
+<h2>Agregar Nueva Camiseta</h2>
+
+<form action="agregar.php" method="POST" enctype="multipart/form-data" class="formulario">
+
+<label>Equipo</label>
+<input type="text" name="Equipo" required>
+
+<label>Liga</label>
+<input type="text" name="Liga" required>
+
+<label>Año</label>
+<input type="number" name="Anio" required>
+
+<label>Talle</label>
+<select name="talle">
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+    <option>XL</option>
+</select>
+
+<label>Precio</label>
+<input type="number" name="Precio" required>
+
+<label>Imagen</label>
+<input type="file" name="Imagen" accept="image/*" required>
+
+<input type="submit" value="Guardar Camiseta">
+
+</form>
+
+</body>
+
+</html>
